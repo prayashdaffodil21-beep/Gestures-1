@@ -5,12 +5,12 @@ plugins {
 
 android {
     namespace 'com.helix.app'
-    compileSdk 35
+    compileSdk 34
 
     defaultConfig {
         applicationId 'com.helix.app'
         minSdk 29
-        targetSdk 35
+        targetSdk 34
         versionCode 3
         versionName '2.1'
     }
