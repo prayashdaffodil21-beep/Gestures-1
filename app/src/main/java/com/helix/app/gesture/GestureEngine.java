@@ -28,12 +28,10 @@ public class GestureEngine {
     ) {
         long now = System.currentTimeMillis();
 
-        // Open hand arms the lock gesture.
         if (openHand) {
             armedByOpenHand = true;
         }
 
-        // A fist locks only after an open hand was detected.
         if (armedByOpenHand && closedFist
                 && now - lastLockTime > LOCK_COOLDOWN) {
 
@@ -45,7 +43,6 @@ public class GestureEngine {
             }
         }
 
-        // Snap gesture cooldown.
         if (snapDetected && now - lastSnapTime > SNAP_COOLDOWN) {
             lastSnapTime = now;
 
